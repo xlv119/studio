@@ -7,7 +7,7 @@ export function AboutSection() {
 
     return (
         <section id="about" className="bg-secondary">
-            <div className="container mx-auto">
+            <div className="container">
                 <div className="grid md:grid-cols-2 gap-12 items-center">
                     <div className="order-2 md:order-1">
                         <h2 className="text-3xl font-headline font-bold text-primary mb-4">Our Story</h2>

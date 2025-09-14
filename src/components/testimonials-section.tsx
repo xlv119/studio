@@ -6,7 +6,7 @@ import { Quote } from "lucide-react";
 export function TestimonialsSection() {
     return (
         <section id="testimonials">
-            <div className="container mx-auto text-center">
+            <div className="container text-center">
                 <h2 className="text-3xl font-headline font-bold text-primary mb-4">What Our Customers Say</h2>
                 <p className="max-w-2xl mx-auto text-muted-foreground mb-12">
                     We love our community, and they love us back. Here's what they have to share.

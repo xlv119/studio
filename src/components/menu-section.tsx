@@ -5,7 +5,7 @@ import { Separator } from "@/components/ui/separator";
 export function MenuSection() {
     return (
         <section id="menu">
-            <div className="container mx-auto text-center">
+            <div className="container text-center">
                 <h2 className="text-3xl font-headline font-bold text-primary mb-4">Our Menu</h2>
                 <p className="max-w-2xl mx-auto text-muted-foreground mb-12">
                     A carefully curated selection of coffees, teas, and pastries to delight your senses.

@@ -5,7 +5,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 export function GallerySection() {
   return (
     <section id="gallery" className="bg-secondary">
-      <div className="container mx-auto text-center">
+      <div className="container text-center">
         <h2 className="text-3xl font-headline font-bold text-primary mb-4">Our Gallery</h2>
         <p className="max-w-2xl mx-auto text-muted-foreground mb-12">
           A glimpse into the moments and details that make Khalifa Cafe special.
