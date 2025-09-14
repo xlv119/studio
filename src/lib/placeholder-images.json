@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A beautiful latte art in a cozy cafe setting.",
+      "imageUrl": "https://picsum.photos/seed/hero/1800/1000",
+      "imageHint": "cafe latte"
+    },
+    {
+      "id": "about",
+      "description": "The warm and inviting interior of Khalifa Cafe.",
+      "imageUrl": "https://picsum.photos/seed/about/600/800",
+      "imageHint": "cafe interior"
+    },
+    {
+      "id": "gallery1",
+      "description": "A cup of latte with intricate art on a wooden table.",
+      "imageUrl": "https://picsum.photos/seed/gallery1/500/700",
+      "imageHint": "latte art"
+    },
+    {
+      "id": "gallery2",
+      "description": "The cozy interior of Khalifa Cafe with warm lighting and comfortable seating.",
+      "imageUrl": "https://picsum.photos/seed/gallery2/500/700",
+      "imageHint": "cafe interior"
+    },
+    {
+      "id": "gallery3",
+      "description": "A close-up of a freshly baked croissant on a plate.",
+      "imageUrl": "https://picsum.photos/seed/gallery3/500/700",
+      "imageHint": "fresh croissant"
+    },
+    {
+      "id": "gallery4",
+      "description": "A barista carefully preparing a pour-over coffee.",
+      "imageUrl": "https://picsum.photos/seed/gallery4/500/700",
+      "imageHint": "barista pour-over"
+    },
+    {
+      "id": "gallery5",
+      "description": "The exterior of Khalifa Cafe with a welcoming sign.",
+      "imageUrl": "https://picsum.photos/seed/gallery5/500/700",
+      "imageHint": "cafe storefront"
+    },
+    {
+      "id": "gallery6",
+      "description": "A selection of colorful pastries displayed at the counter.",
+      "imageUrl": "https://picsum.photos/seed/gallery6/500/700",
+      "imageHint": "pastry display"
+    }
+  ]
 }

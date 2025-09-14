@@ -1,4 +1,4 @@
-# Firebase Studio
+# Khalifa Cafe
 
 This is a NextJS starter in Firebase Studio.
 
