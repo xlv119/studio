@@ -15,7 +15,7 @@ const playfairDisplay = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: 'Khalifa Cafe',
+  title: 'Orchestra',
   description: 'A cozy spot for coffee lovers.',
 };
 
